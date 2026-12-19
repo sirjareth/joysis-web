@@ -412,7 +412,9 @@
     </script>
     <script>
       document.querySelectorAll(".student-video-player").forEach(function (video) {
-        var startTime = Number(video.dataset.startTime) || 15;
+        var startTime = video.hasAttribute("data-start-time")
+          ? Number(video.dataset.startTime)
+          : 15;
         video.addEventListener("loadedmetadata", function () {
           if (video.duration > startTime) video.currentTime = startTime;
         });
