@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Joysis Tech Voc Inc</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <script>
+      window.currentPage = "contact";
+    </script>
+    <script src="js/partials.js"></script>
+    <div id="site-header"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="wrap">
+          <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+          <div class="eyebrow">ACHIEVING EXCELLENCE TOGETHER</div>
+          <h1>Contact us</h1>
+          <p style="color: #cfe1d5; max-width: 60ch">
+            Questions about training schedules, the program, or anything else —
+            reach out and we'll get back to you.
+          </p>
+        </div>
+      </section>
+
+      <section class="bg-surface">
+        <div class="wrap contact-grid">
+          <div>
+            <h2>Get in touch</h2>
+            <div class="contact-detail">
+              <span class="ic">ADDR</span>
+              <div>No. 1 Inda Maria Rd., Potrero, Malabon City 1475</div>
+            </div>
+            <div class="contact-detail">
+              <span class="ic">TEL</span>
+              <div><a href="tel:+639567331509">0956-733-1509</a></div>
+            </div>
+            <div class="contact-detail">
+              <span class="ic">MAIL</span>
+              <div>
+                <a href="mailto:info@joysistvi.edu.ph">info@joysistvi.edu.ph</a
+                ><br /><a href="mailto:joysistechvoc@gmail.com"
+                  >joysistechvoc@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="ic">SOC</span>
+              <div>
+                <a
+                  href="https://facebook.com/joysistvi"
+                  target="_blank"
+                  rel="noopener"
+                  >facebook.com/joysistvi</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <h3 style="margin-top: 0">Send us a message</h3>
+            <form
+              onsubmit="
+                event.preventDefault();
+                alert('Prototype form — connect this to your form handler.');
+              "
+            >
+              <div class="form-field">
+                <label for="name">Name</label
+                ><input id="name" type="text" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label
+                ><input id="email" type="email" required />
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label
+                ><textarea id="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                Send message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-map-section" aria-labelledby="contact-map-title">
+        <div class="contact-map-heading">
+          <div class="wrap">
+            <div class="eyebrow">COME VISIT US</div>
+            <h2 id="contact-map-title">Find Joysis in Malabon</h2>
+            <p>No. 1 Inda Maria Rd., Potrero, Malabon City 1475</p>
+          </div>
+        </div>
+        <div class="contact-map-frame">
+          <iframe
+            title="Map showing Joysis Tech Voc Inc. in Potrero, Malabon City"
+            src="https://maps.google.com/maps?q=Joysis%20Tech%20Voc%20Inc%20Potrero%20Malabon%20City&amp;z=16&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </body>
+</html>
