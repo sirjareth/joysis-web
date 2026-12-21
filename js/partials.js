@@ -15,15 +15,15 @@
       <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
       <ul class="nav-links">
         <li class="${page==='home'?'current':''}"><a class="top-link" href="index.html">Home</a></li>
-        <li class="${page==='about'?'current':''}"><a class="top-link" href="about.html">About us</a></li>
-        <li class="${page==='team'?'current':''}"><a class="top-link" href="team.html">Our Team</a></li>
         <li class="has-dropdown ${progCurrent}">
           <a class="top-link" href="#" aria-haspopup="true" aria-expanded="false" onclick="event.preventDefault(); var item=this.parentElement; var opened=item.classList.toggle('open'); this.setAttribute('aria-expanded', opened)">Program</a>
           <div class="dropdown">
-            <a href="java.html">Prog Java NCIII</a>
+            <a href="java.html">Programming Java NCIII</a>
             <a href="csih.html">CSIH Level 1</a>
           </div>
         </li>
+        <li class="${page==='team'?'current':''}"><a class="top-link" href="team.html">Our Team</a></li>
+        <li class="${page==='about'?'current':''}"><a class="top-link" href="about.html">About us</a></li>
         <li class="${page==='contact'?'current':''}"><a class="top-link" href="contact.html">Contact</a></li>
         <li><a class="top-link" href="https://www.tesda.gov.ph" target="_blank" rel="noopener">TESDA</a></li>
         <li><a class="nav-cta" href="contact.html">Register now</a></li>
