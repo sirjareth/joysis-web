@@ -6,6 +6,7 @@
     <title>
       Joysis Tech Voc Inc — Free Java &amp; CSIH Training, TESDA-Accredited
     </title>
+    <link rel="icon" type="image/png" href="images/J-transpareng-bg.png" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -170,9 +171,8 @@
             <p>Hear directly from Joysis learners about their training, achievements, and next steps.</p>
           </div>
           <div class="top-student-video-grid">
-            <!-- Local student videos use the native browser video player. -->
             <article class="top-student-video-card">
-              <video class="student-video-player" src="videos/PRJ%20Batch%201%202026%20Top%201.mp4" controls playsinline preload="metadata" poster="images/students-pic/Geraillo,%20Rolando%20Jr.%20B.png" data-start-time="0" aria-label="Rolando Jr. Geraillo, PRJ Batch 1 2026 Top 1"></video>
+              <iframe class="student-video-player" src="https://www.youtube-nocookie.com/embed/Y1Su6ZJpVVQ" title="Rolando Jr. Geraillo, PRJ Batch 1 2026 Top 1" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
               <div class="top-student-video-copy">
                 <span class="top-student-video-label">TOP STUDENT STORY</span>
                 <h3>PRJ Batch 1 2026 · Top 1</h3>
@@ -180,7 +180,7 @@
               </div>
             </article>
             <article class="top-student-video-card">
-              <video class="student-video-player" src="videos/PRJ%20Batch%202%202026%20Top%201.mp4" controls playsinline preload="metadata" data-start-time="15" aria-label="Osana, Lester Fuentes, PRJ Batch 2 2026 Top 1"></video>
+              <iframe class="student-video-player" src="https://www.youtube-nocookie.com/embed/Uk3SxkOnzzI" title="Osana, Lester Fuentes, PRJ Batch 2 2026 Top 1" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
               <div class="top-student-video-copy">
                 <span class="top-student-video-label">TOP STUDENT STORY</span>
                 <h3>PRJ Batch 2 2026 · Top 1</h3>
@@ -409,19 +409,6 @@
         }
         tick();
       })();
-    </script>
-    <script>
-      document.querySelectorAll(".student-video-player").forEach(function (video) {
-        var startTime = video.hasAttribute("data-start-time")
-          ? Number(video.dataset.startTime)
-          : 15;
-        video.addEventListener("loadedmetadata", function () {
-          if (video.duration > startTime) video.currentTime = startTime;
-        });
-        video.addEventListener("play", function () {
-          if (video.currentTime < startTime) video.currentTime = startTime;
-        });
-      });
     </script>
   </body>
 </html>

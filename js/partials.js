@@ -16,6 +16,7 @@
       <ul class="nav-links">
         <li class="${page==='home'?'current':''}"><a class="top-link" href="index.html">Home</a></li>
         <li class="${page==='about'?'current':''}"><a class="top-link" href="about.html">About us</a></li>
+        <li class="${page==='team'?'current':''}"><a class="top-link" href="team.html">Our Team</a></li>
         <li class="has-dropdown ${progCurrent}">
           <a class="top-link" href="#" aria-haspopup="true" aria-expanded="false" onclick="event.preventDefault(); var item=this.parentElement; var opened=item.classList.toggle('open'); this.setAttribute('aria-expanded', opened)">Program</a>
           <div class="dropdown">

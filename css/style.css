@@ -687,32 +687,247 @@ section {
 }
 
 .person {
-  text-align:center
+  overflow:hidden;
+  background:#1D1D1D;
+  text-align:center;
+  transition:transform .2s ease,box-shadow .2s ease
 }
 
-.person-avatar {
-  display:flex;
-  width:88px;
-  height:88px;
-  align-items:center;
-  justify-content:center;
-  margin:0 auto 14px;
-  border:2px solid var(--green);
-  border-radius:50%;
-  background:var(--green-tint);
-  color:var(--green-dark);
-  font:700 26px var(--font-display)
+.person-photo {
+  display:block;
+  width:100%;
+  aspect-ratio:1.12 / 1;
+  margin:0;
+  object-fit:cover;
+  object-position:center 32%;
+  background:linear-gradient(145deg,#e8eee9 0%,#c7d4cb 52%,#9bad9f 100%);
 }
 
+.person-photo-jaycette {
+  object-fit:contain;
+  background:#fff;
+}
+
+.person h3,
 .person h4 {
-  margin:0 0 2px;
-  color:var(--ink);
-  font-size:15px
+  margin:0;
+  padding:16px 14px 2px;
+  color:#fff;
+  font-size:21px;
+  min-height:58px;
+  line-height:1.2
 }
 
 .person span {
-  color:var(--ink-soft);
-  font:12px var(--font-mono)
+  display:block;
+  padding:6px 12px 24px;
+  color:#D6E2D9;
+  font:12px var(--font-body)
+}
+
+.person:hover {
+  transform:translateY(-4px);
+  box-shadow:0 14px 30px rgba(18,36,27,.16)
+}
+
+.team-hero {
+  position:relative;
+  overflow:hidden;
+  padding:78px 0 88px;
+  background:var(--surface)
+}
+
+.team-hero-grid {
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+  align-items:center;
+  gap:clamp(36px,6vw,88px)
+}
+
+.team-hero-copy {
+  max-width:560px
+}
+
+.team-hero h1 {
+  margin:14px 0 22px;
+  color:var(--ink);
+  font-size:clamp(42px,5vw,68px);
+  line-height:1.04;
+  letter-spacing:-.035em
+}
+
+.team-hero h1 span {
+  color:var(--green)
+}
+
+.team-hero-copy p {
+  max-width:520px;
+  margin-bottom:12px;
+  font-size:16px
+}
+
+.team-hero-button {
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  margin-top:14px
+}
+
+.team-hero-button span {
+  font-size:20px;
+  line-height:1
+}
+
+.team-hero-visual {
+  position:relative;
+  isolation:isolate
+}
+
+.team-hero-visual::before,
+.team-hero-visual::after {
+  position:absolute;
+  z-index:-1;
+  content:""
+}
+
+.team-hero-visual::before {
+  top:-48px;
+  right:-44px;
+  width:210px;
+  height:210px;
+  border:2px solid rgba(31,122,77,.18);
+  transform:rotate(45deg)
+}
+
+.team-hero-visual::after {
+  right:-48px;
+  bottom:-42px;
+  width:170px;
+  height:170px;
+  background:rgba(31,122,77,.14);
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)
+}
+
+.team-hero-visual img {
+  display:block;
+  width:100%;
+  height:clamp(330px,36vw,470px);
+  border-radius:4px;
+  object-fit:cover;
+  object-position:center 48%;
+  box-shadow:0 22px 54px rgba(18,36,27,.14)
+}
+
+.team-quote {
+  position:relative;
+  overflow:hidden;
+  padding:58px 0;
+  background:#1D1D1D
+}
+
+.team-quote-inner {
+  max-width:1040px;
+  text-align:center
+}
+
+.team-quote blockquote {
+  margin:0;
+  color:#fff;
+  font:700 clamp(26px,3.2vw,42px)/1.2 var(--font-body);
+  letter-spacing:-.025em
+}
+
+.team-quote blockquote span {
+  color:#36C98A
+}
+
+.team-quote p {
+  margin:18px 0 0;
+  color:#D6E2D9;
+  font-weight:600
+}
+
+.team-members {
+  padding:78px 0 96px
+}
+
+.team-section-head {
+  max-width:850px;
+  margin:0 auto 44px;
+  text-align:center
+}
+
+.team-section-head h2 {
+  margin:10px 0 12px;
+  font-size:clamp(32px,4vw,48px);
+  line-height:1.12
+}
+
+.team-section-head p {
+  max-width:720px;
+  margin:0 auto
+}
+
+.team-people-grid {
+  gap:30px
+}
+
+@media(max-width:900px) {
+  .team-hero-grid {
+    grid-template-columns:1fr;
+    gap:44px
+  }
+
+  .team-hero-copy {
+    max-width:720px
+  }
+
+  .team-hero-visual img {
+    height:min(58vw,460px)
+  }
+}
+
+@media(max-width:600px) {
+  .team-hero {
+    padding:48px 0 64px
+  }
+
+  .team-hero-grid {
+    gap:34px
+  }
+
+  .team-hero h1 {
+    font-size:clamp(38px,11vw,54px)
+  }
+
+  .team-hero-visual::before {
+    top:-25px;
+    right:-20px;
+    width:130px;
+    height:130px
+  }
+
+  .team-hero-visual::after {
+    right:-24px;
+    bottom:-24px;
+    width:105px;
+    height:105px
+  }
+
+  .team-hero-visual img {
+    height:62vw;
+    min-height:250px
+  }
+
+  .team-quote {
+    padding:42px 0
+  }
+
+  .team-members {
+    padding:58px 0 70px
+  }
 }
 
 
@@ -1572,6 +1787,7 @@ section {
   display:block;
   width:100%;
   aspect-ratio:16/9;
+  border:0;
   background:#0b2117;
   object-fit:cover
 }
